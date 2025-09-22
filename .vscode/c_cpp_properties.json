@@ -1,0 +1,40 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/taylan/tetra_ws/devel/include/**",
+        "/home/taylan/catkin_ws/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/taylan/tetra_ws/src/external/common/amathutils_lib/include/**",
+        "/home/taylan/tetra_ws/src/localization/fast_gicp/include/**",
+        "/home/taylan/tetra_ws/src/localization/hdl_global_localization/include/**",
+        "/home/taylan/tetra_ws/src/localization/hdl_localization/include/**",
+        "/home/taylan/tetra_ws/src/external/common/lanelet2_extension/include/**",
+        "/home/taylan/tetra_ws/src/perception/lidar_detection/include/**",
+        "/home/taylan/tetra_ws/src/external/common/map_file/include/**",
+        "/home/taylan/tetra_ws/src/localization/ndt_omp/include/**",
+        "/home/taylan/catkin_ws/src/ogretici_paket/include/**",
+        "/home/taylan/tetra_ws/src/external/pluginlib/include/**",
+        "/home/taylan/tetra_ws/src/simulation/pointcloud2laserscan/include/**",
+        "/home/taylan/tetra_ws/src/rqt_template_plugin-master/rqt_template_plugin/include/**",
+        "/home/taylan/tetra_ws/src/external/rviz-panel-main/include/**",
+        "/home/taylan/catkin_ws/src/rviz_plugin_examples-foxy-devel/include/**",
+        "/home/taylan/catkin_ws/src/turtlebot3_simulations/turtlebot3_fake/include/**",
+        "/home/taylan/catkin_ws/src/turtlebot3_simulations/turtlebot3_gazebo/include/**",
+        "/home/taylan/catkin_ws/src/turtlebot3/turtlebot3_slam/include/**",
+        "/home/taylan/tetra_ws/src/simulation/velodyne_simulator/velodyne_gazebo_plugins/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
